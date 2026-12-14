@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #F5F7FA;
+    color: #101B33;
+  }
+}
+
+/* Custom subtle scrollbars for legal workspace */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(36, 59, 100, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(36, 59, 100, 0.4);
+}
+
+/* Markdown legal prose styling */
+.legal-prose h1,
+.legal-prose h2,
+.legal-prose h3,
+.legal-prose h4 {
+  color: #101B33;
+  font-weight: 600;
+  margin-top: 1em;
+  margin-bottom: 0.45em;
+  line-height: 1.35;
+}
+
+.legal-prose h3 {
+  font-size: 0.95rem;
+}
+
+.legal-prose p {
+  margin-bottom: 0.65em;
+  line-height: 1.65;
+}
+
+.legal-prose p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-prose ul,
+.legal-prose ol {
+  margin: 0.5em 0 0.75em 1.25em;
+}
+
+.legal-prose ul {
+  list-style-type: disc;
+}
+
+.legal-prose ol {
+  list-style-type: decimal;
+}
+
+.legal-prose li {
+  margin-bottom: 0.3em;
+  line-height: 1.6;
+}
+
+.legal-prose strong {
+  color: #101B33;
+  font-weight: 600;
+}
+
+.legal-prose blockquote {
+  border-left: 3px solid #C6A15B;
+  background-color: #F8F3E8;
+  padding: 0.5rem 0.85rem;
+  margin: 0.75rem 0;
+  border-radius: 0 0.375rem 0.375rem 0;
+  color: #243B64;
+}
+
+.legal-prose code {
+  background-color: #EEF2F6;
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  font-size: 0.85em;
+}
