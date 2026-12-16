@@ -5,3 +5,30 @@ backend/uploads/*
 !backend/uploads/.gitkeep
 frontend/dist/
 .DS_Store
+# Backend & Frontend dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Frontend build
+frontend/dist/
+frontend/build/
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
