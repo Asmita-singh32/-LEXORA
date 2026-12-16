@@ -14,9 +14,18 @@ const app = express();
 // Security headers
 app.use(helmet());
 
-// CORS configuration
+// // CORS configuration
+// const allowedOrigins = new Set([
+//   env.CLIENT_URL,
+//   'http://localhost:5173',
+//   'http://127.0.0.1:5173',
+// ]);
+
+
+
 const allowedOrigins = new Set([
   env.CLIENT_URL,
+  'https://lexorafrontend.onrender.com',
   'http://localhost:5173',
   'http://127.0.0.1:5173',
 ]);
